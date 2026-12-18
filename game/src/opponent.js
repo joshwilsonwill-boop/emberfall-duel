@@ -15,7 +15,10 @@ export function chooseIntent(state) {
   if (hurt && roll < 0.45) {
     return { kind: 'guard', suit, amount: 6 + Math.floor(round / 2), label: 'GUARD' };
   }
-  if (playerGuarded && roll < 0.4) {
+  // Cap stored charge at +8: without this, a guarded player lets the
+  // Warden charge every round and the next attack grows without bound.
+  // Once capped it falls through to drain or attack instead.
+  if (playerGuarded && roll < 0.4 && state.oppCharge < 8) {
     return { kind: 'charge', suit, amount: 4, label: 'CHARGE' };
   }
   if (roll < 0.18 && state.oppHp < state.oppMax) {
