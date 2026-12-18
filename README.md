@@ -1,5 +1,11 @@
 # Emberfall Duel
 
+[![make.fun best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/joshwilsonwill-boop/emberfall-duel/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/joshwilsonwill-boop/emberfall-duel/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-card-game-20261218-0000
+
 An original duelling card game. You face the Warden across a felt table,
 five cards in hand, energy to spend each round, and one telegraphed intent
 to read before it lands.
